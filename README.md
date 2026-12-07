@@ -1,4 +1,17 @@
 # SupernovaController
+
+> [!WARNING]
+> **Deprecated — no longer maintained.** For Supernova and Pulsar in Python, use [pycosmicsdk](https://pypi.org/project/pycosmicsdk/) (`pip install pycosmicsdk`): [docs](https://binhollc.github.io/pycosmicsdk/) · [migration guide](https://binhollc.github.io/pycosmicsdk/migration.html). For C++, use [CosmicSDK](https://binhollc.github.io/CosmicSDK/). Questions: [support.binho.io](https://support.binho.io).
+>
+> `supernovacontroller` 2.1.0 pins `BinhoSupernova==3.2.0` and hangs in `open()` on Supernova firmware 4.x. Existing scripts run on pycosmicsdk by changing the imports:
+>
+> ```python
+> # before
+> from supernovacontroller.sequential import SupernovaDevice
+> # after
+> from pycosmicsdk.legacy.supernovacontroller.sequential import SupernovaDevice
+> ```
+
 Manages communications with the Supernova host-adapter USB HID device.
 
 ## Introduction
