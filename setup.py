@@ -11,7 +11,7 @@ if gh_token:
 
 setup(
     name='supernovacontroller',
-    version='2.1.0',
+    version='2.1.1',
     packages=find_packages(),
     data_files=[
         ('lib/site-packages/supernovacontrollerexamples', ['examples/basic_i2c_example.py', 'examples/basic_i3c_example.py', 'examples/i3c_ibi_example.py', 'examples/ICM42605_i3c_example.py', 'examples/basic_i3c_target_example.py',
@@ -29,7 +29,7 @@ setup(
       'BinhoSupernova==3.2.0',
     ] + dev_dependencies,
     classifiers=[
-        'Development Status :: 3 - Alpha',
+        'Development Status :: 7 - Inactive',
         'Intended Audience :: Developers',
         'Programming Language :: Python :: 3',
         'Operating System :: OS Independent',
